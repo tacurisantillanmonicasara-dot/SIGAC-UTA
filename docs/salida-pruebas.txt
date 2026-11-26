@@ -1,0 +1,172 @@
+[OK]    [EXTREMO] Lista nueva esta vacia
+[OK]    [NORMAL] Lista conserva el orden de insercion
+[OK]    [NORMAL] Lista obtiene por indice
+[OK]    [NORMAL] Lista elimina el ultimo y sigue aceptando datos
+[OK]    [NORMAL] Lista tras eliminar el ultimo y agregar
+[OK]    [EXTREMO] Lista no elimina un dato inexistente
+[OK]    [NORMAL] Lista elimina el primero
+[OK]    [ERROR] Lista rechaza dato nulo
+[OK]    [ERROR] Lista rechaza indice fuera de rango
+[OK]    [ERROR] Lista vacia no permite eliminarPrimero
+[OK]    [EXTREMO] Vector crece mas alla de la capacidad inicial
+[OK]    [NORMAL] Vector obtiene por indice
+[OK]    [NORMAL] Vector desplaza elementos al eliminar
+[OK]    [NORMAL] Vector busca indice de un valor
+[OK]    [ERROR] Vector rechaza indice invalido
+[OK]    [ERROR] Vector rechaza nulo
+[OK]    [NORMAL] Pila devuelve en orden LIFO
+[OK]    [NORMAL] Pila verCima no extrae
+[OK]    [EXTREMO] Pila queda vacia tras extraer todo
+[OK]    [ERROR] Pila vacia lanza excepcion al desapilar
+[OK]    [NORMAL] Cola devuelve en orden FIFO
+[OK]    [NORMAL] Cola verFrente no extrae
+[OK]    [EXTREMO] Cola reutilizable tras vaciarse
+[OK]    [ERROR] Cola vacia lanza excepcion al desencolar
+[OK]    [ERROR] Cola rechaza nulo
+[OK]    [NORMAL] ABB inorden del caso
+[OK]    [NORMAL] ABB preorden del caso
+[OK]    [NORMAL] ABB posorden del caso
+[OK]    [NORMAL] ABB altura del caso
+[OK]    [NORMAL] ABB busca una matricula existente
+[OK]    [NORMAL] ABB cuenta 3 comparaciones en la busqueda de 80
+[OK]    [EXTREMO] ABB devuelve nulo para matricula inexistente
+[OK]    [NORMAL] ABB minimo
+[OK]    [NORMAL] ABB maximo
+[OK]    [ERROR] ABB rechaza matricula duplicada
+[OK]    [ERROR] ABB rechaza estudiante nulo
+[OK]    [NORMAL] ABB inorden tras eliminar 30 (dos hijos)
+[OK]    [NORMAL] ABB preorden tras eliminar 30 usa el sucesor 40
+[OK]    [NORMAL] ABB elimina una hoja
+[OK]    [NORMAL] ABB elimina la raiz con dos hijos
+[OK]    [EXTREMO] ABB elimina inexistente sin cambiar tamano
+[OK]    [EXTREMO] ABB queda vacio al eliminar el unico nodo
+[OK]    [ERROR] ABB vacio lanza excepcion al eliminar
+[OK]    [ERROR] ABB vacio lanza excepcion en minimo
+[OK]    [EXTREMO] ABB degenerado tiene altura n-1
+[OK]    [NORMAL] Arbol general preorden
+[OK]    [NORMAL] Arbol general posorden
+[OK]    [NORMAL] Arbol general por niveles usa cola
+[OK]    [NORMAL] Arbol general cuenta hojas
+[OK]    [NORMAL] Arbol general altura
+[OK]    [NORMAL] Arbol general nivel de una carrera
+[OK]    [EXTREMO] Arbol general nivel de nodo inexistente
+[OK]    [ERROR] Arbol general rechaza padre inexistente
+[OK]    [ERROR] Arbol general rechaza etiqueta duplicada
+[OK]    [ERROR] Arbol general no elimina la raiz
+[OK]    [NORMAL] Arbol general elimina un subarbol completo
+[OK]    [EXTREMO] Arbol general elimina inexistente devuelve falso
+[OK]    [ERROR] Grafo vacio lanza excepcion en BFS
+[OK]    [ERROR] Grafo rechaza vertice duplicado
+[OK]    [ERROR] Grafo rechaza arista duplicada
+[OK]    [ERROR] Grafo rechaza vertice inexistente
+[OK]    [ERROR] Grafo rechaza lazo
+[OK]    [ERROR] Grafo rechaza peso no positivo
+[OK]    [ERROR] Grafo rechaza eliminar arista inexistente
+[OK]    [NORMAL] Grafo elimina aristas entrantes de un vertice
+[OK]    [NORMAL] Grafo ya no tiene la arista A -> B
+[OK]    [NORMAL] Grafo elimina vertice y sus aristas
+[OK]    [EXTREMO] Grafo sin aristas tras eliminar vertice
+[OK]    [EXTREMO] Grafo de un vertice: BFS devuelve solo el origen
+[OK]    [EXTREMO] Grafo con ciclo no repite vertices en DFS
+[OK]    [NORMAL] Grafo no dirigido cuenta cada arista una vez
+[OK]    [NORMAL] Red lab tiene seis equipos
+[OK]    [NORMAL] Red lab BFS desde PC1
+[OK]    [NORMAL] Red lab DFS desde PC1
+[OK]    [NORMAL] Red lab identifica PC4 como no alcanzable
+[OK]    [NORMAL] Red lab hay camino de PC1 a PC2
+[OK]    [NORMAL] Red lab no hay camino de PC1 a PC4
+[OK]    [NORMAL] Red lab es dirigida: no hay camino de PC2 a PC1
+[OK]    [NORMAL] Red lab BFS tras eliminar SW1 -> SRV1
+[OK]    [NORMAL] Red lab no alcanzables tras eliminar la arista
+[OK]    [ERROR] Red lab rechaza origen inexistente en BFS
+[OK]    [ERROR] Red lab rechaza equipo duplicado
+[OK]    [EXTREMO] Red lab desde equipo aislado solo se alcanza a si mismo
+[OK]    [NORMAL] Red social: amigos de Ana
+[OK]    [NORMAL] Red social: recomendaciones para Ana
+[OK]    [NORMAL] Red social excluye al usuario y a sus amigos directos
+[OK]    [NORMAL] Red social: recomendaciones para Diego
+[OK]    [NORMAL] Red social: amistad es simetrica
+[OK]    [EXTREMO] Usuario sin amigos no tiene recomendaciones
+[OK]    [EXTREMO] Empates se ordenan alfabeticamente
+[OK]    [ERROR] Red social rechaza usuario inexistente
+[OK]    [ERROR] Red social rechaza amistad duplicada
+[OK]    [ERROR] Red social rechaza amistad consigo mismo
+[OK]    [ERROR] Red social rechaza nombre nulo
+[OK]    [NORMAL] Tras eliminar Carla-Elena solo queda Diego
+[OK]    [lista] [NORMAL] Registro de siete estudiantes
+[OK]    [lista] [NORMAL] Listado conserva el orden de registro
+[OK]    [lista] [NORMAL] Busqueda ABB encuentra la matricula 40
+[OK]    [lista] [NORMAL] Busqueda secuencial encuentra la matricula 40
+[OK]    [lista] [NORMAL] Secuencial usa 7 comparaciones para la matricula 80
+[OK]    [lista] [NORMAL] ABB usa 3 comparaciones para la matricula 80
+[OK]    [lista] [NORMAL] Estudiante aparece en la jerarquia
+[OK]    [lista] [ERROR] Rechaza matricula duplicada
+[OK]    [lista] [ERROR] El rechazo no altera el total
+[OK]    [lista] [ERROR] Rechaza estudiante nulo
+[OK]    [lista] [ERROR] Rechaza carrera inexistente
+[OK]    [lista] [ERROR] Rechaza matricula no positiva
+[OK]    [lista] [ERROR] Rechaza nombre vacio
+[OK]    [lista] [ERROR] Eliminar matricula inexistente
+[OK]    [lista] [ERROR] Actualizar matricula inexistente
+[OK]    [lista] [EXTREMO] Buscar matricula inexistente devuelve nulo
+[OK]    [lista] [EXTREMO] Comparacion de inexistente no la marca como encontrada
+[OK]    [lista] [NORMAL] Eliminar 30 conserva el inorden del ABB
+[OK]    [lista] [NORMAL] Eliminar 30 lo quita del almacen
+[OK]    [lista] [NORMAL] Eliminar 30 lo quita de la jerarquia
+[OK]    [lista] [NORMAL] Actualizar mueve al estudiante de carrera en la jerarquia
+[OK]    [lista] [ERROR] Eliminar con estructura vacia
+[OK]    [lista] [EXTREMO] Buscar en estructura vacia devuelve nulo
+[OK]    [lista] [ERROR] Gestor rechaza almacen nulo
+[OK]    [vector] [NORMAL] Registro de siete estudiantes
+[OK]    [vector] [NORMAL] Listado conserva el orden de registro
+[OK]    [vector] [NORMAL] Busqueda ABB encuentra la matricula 40
+[OK]    [vector] [NORMAL] Busqueda secuencial encuentra la matricula 40
+[OK]    [vector] [NORMAL] Secuencial usa 7 comparaciones para la matricula 80
+[OK]    [vector] [NORMAL] ABB usa 3 comparaciones para la matricula 80
+[OK]    [vector] [NORMAL] Estudiante aparece en la jerarquia
+[OK]    [vector] [ERROR] Rechaza matricula duplicada
+[OK]    [vector] [ERROR] El rechazo no altera el total
+[OK]    [vector] [ERROR] Rechaza estudiante nulo
+[OK]    [vector] [ERROR] Rechaza carrera inexistente
+[OK]    [vector] [ERROR] Rechaza matricula no positiva
+[OK]    [vector] [ERROR] Rechaza nombre vacio
+[OK]    [vector] [ERROR] Eliminar matricula inexistente
+[OK]    [vector] [ERROR] Actualizar matricula inexistente
+[OK]    [vector] [EXTREMO] Buscar matricula inexistente devuelve nulo
+[OK]    [vector] [EXTREMO] Comparacion de inexistente no la marca como encontrada
+[OK]    [vector] [NORMAL] Eliminar 30 conserva el inorden del ABB
+[OK]    [vector] [NORMAL] Eliminar 30 lo quita del almacen
+[OK]    [vector] [NORMAL] Eliminar 30 lo quita de la jerarquia
+[OK]    [vector] [NORMAL] Actualizar mueve al estudiante de carrera en la jerarquia
+[OK]    [vector] [ERROR] Eliminar con estructura vacia
+[OK]    [vector] [EXTREMO] Buscar en estructura vacia devuelve nulo
+[OK]    [vector] [ERROR] Gestor rechaza almacen nulo
+[OK]    [NORMAL] Cola de atencion acumula tres solicitudes
+[OK]    [NORMAL] Atencion FIFO: primera solicitud
+[OK]    [NORMAL] Atencion FIFO: segunda solicitud
+[OK]    [NORMAL] Atencion FIFO: tercera solicitud
+[OK]    [ERROR] Atender con cola vacia
+[OK]    [ERROR] Solicitud de matricula inexistente
+[OK]    [ERROR] Solicitud sin descripcion
+[OK]    [NORMAL] Los ids de solicitud siguen incrementando
+[OK]    [ERROR] Deshacer con historial vacio
+[OK]    [NORMAL] Deshacer revierte primero el ultimo registro (LIFO)
+[OK]    [NORMAL] Deshacer registro elimina de ABB y jerarquia
+[OK]    [NORMAL] Deshacer eliminacion restaura al estudiante
+[OK]    [NORMAL] Deshacer actualizacion restaura el nombre
+[OK]    [EXTREMO] Deshacer todo deja el sistema vacio
+[OK]    [ERROR] Historial agotado lanza excepcion
+[OK]    [NORMAL] Caso: inorden inicial 20..80
+[OK]    [NORMAL] Caso: inorden tras eliminar 30
+[OK]    [NORMAL] Caso: tres solicitudes atendidas en orden FIFO
+[OK]    [NORMAL] Caso: dos operaciones deshechas en orden LIFO
+[OK]    [NORMAL] Caso: BFS desde PC1
+[OK]    [NORMAL] Caso: PC4 no alcanzable
+[OK]    [NORMAL] Caso: conectividad actualizada tras eliminar arista
+[OK]    [NORMAL] Caso: Diego con dos amigos en comun
+[OK]    [NORMAL] Caso: Elena con un amigo en comun
+[OK]    [NORMAL] Caso: estado final con siete estudiantes
+[OK]    [NORMAL] Caso: cola de atencion queda vacia
+
+Pruebas aprobadas: 169
+Pruebas falladas:  0

@@ -1,0 +1,75 @@
+
+===== SIGAC-UTA =====
+1. Gestion de estudiantes (M1, M3)
+2. Atencion de solicitudes de laboratorio (M2)
+3. Jerarquia academica (M3)
+4. Red de laboratorios (M4)
+5. Red social y recomendaciones (M5)
+6. Ejecutar el caso integrador completo
+0. Salir
+Opcion: === CASO INTEGRADOR SIGAC-UTA ===
+
+--- M1 y M3: estudiantes, ABB y jerarquia ---
+Orden de insercion: 50, 30, 70, 20, 40, 60, 80
+ABB inorden:   20, 30, 40, 50, 60, 70, 80
+ABB preorden:  50, 30, 20, 40, 70, 60, 80
+ABB posorden:  20, 40, 30, 60, 80, 70, 50
+Comparacion de busqueda: Matricula 80 encontrada | secuencial: 7 comparaciones | ABB: 3 comparaciones
+
+Jerarquia academica:
+Universidad Tecnica de Ambato
+    +-- FISEI
+        +-- Ingenieria en Software
+            +-- 50 - Luis Mora
+            +-- 30 - Maria Paredes
+            +-- 70 - Jorge Vera
+            +-- 20 - Sofia Lara
+            +-- 40 - Carlos Naranjo
+            +-- 60 - Daniela Ruiz
+            +-- 80 - Pablo Salazar
+        +-- Tecnologias de la Informacion
+        +-- Telecomunicaciones
+
+Se elimino la matricula 30 (nodo con dos hijos, sucesor inorden)
+ABB inorden:   20, 40, 50, 60, 70, 80
+ABB preorden:  50, 40, 20, 70, 60, 80
+Se actualizo el nombre de la matricula 60: Daniela Ruiz Mora
+
+--- M2: cola FIFO y pila LIFO ---
+Solicitudes en cola: 3
+Atendida (FIFO): Solicitud #1 (matricula 50): Reserva de laboratorio de redes
+Atendida (FIFO): Solicitud #2 (matricula 20): Prestamo de equipo de medicion
+Atendida (FIFO): Solicitud #3 (matricula 70): Acceso al servidor de practicas
+Deshecha (LIFO): ACTUALIZAR matricula 60
+Deshecha (LIFO): ELIMINAR matricula 30
+ABB inorden tras deshacer: 20, 30, 40, 50, 60, 70, 80
+Nombre de la matricula 60 restaurado: Daniela Ruiz
+
+--- M4: red de laboratorios (grafo dirigido y ponderado) ---
+PC1 -> SW1(1), PC3(4)
+SW1 -> SRV1(2)
+SRV1 -> PC2(1)
+PC2 -> (sin conexiones)
+PC3 -> (sin conexiones)
+PC4 -> (sin conexiones)
+BFS desde PC1: PC1, SW1, PC3, SRV1, PC2
+DFS desde PC1: PC1, SW1, SRV1, PC2, PC3
+No alcanzables desde PC1: PC4
+Se elimino la arista SW1 -> SRV1
+BFS desde PC1: PC1, SW1, PC3
+No alcanzables desde PC1: SRV1, PC2, PC4
+
+--- M5: recomendaciones de contactos ---
+Amigos de Ana: Beto, Carla
+Recomendado a Ana: Diego (2 amigos en comun)
+Recomendado a Ana: Elena (1 amigo en comun)
+
+===== SIGAC-UTA =====
+1. Gestion de estudiantes (M1, M3)
+2. Atencion de solicitudes de laboratorio (M2)
+3. Jerarquia academica (M3)
+4. Red de laboratorios (M4)
+5. Red social y recomendaciones (M5)
+6. Ejecutar el caso integrador completo
+0. Salir
+Opcion: Hasta pronto
